@@ -129,7 +129,7 @@ def _throttle_sec(url: str) -> None:
 def _json_url(url: str) -> Any:
     return json.loads(_url_bytes(url).decode("utf-8"))
 def _url_bytes(url: str) -> bytes:
-    request = Request(url, headers={"User-Agent": "StockDataPlatform/1.0 brucedodo@users.noreply.local"})
+    request = Request(url, headers={"User-Agent": "StockDataPlatform/1.0 maintainer@users.noreply.local"})
     context = None
     for attempt in range(3):
         try:

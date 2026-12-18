@@ -360,7 +360,7 @@ class AkshareSource:
         except ImportError:
             pass
         for attempt in range(6):
-            headers = {"User-Agent": "StockDataPlatform/1.0 brucedodo@users.noreply.local"}
+            headers = {"User-Agent": "StockDataPlatform/1.0 maintainer@users.noreply.local"}
             if payload:
                 headers["Range"] = f"bytes={len(payload)}-"
             try:
