@@ -1,0 +1,18 @@
+[project]
+name = "stock-data"
+version = "0.1.0"
+description = "A股财务数据展示与筛选平台"
+requires-python = ">=3.10"
+dependencies = [
+  "akshare>=1.14.0",
+  "baostock>=0.8.8",
+  "pandas>=2.0.0",
+  "pypdf>=5.0.0"
+]
+
+[project.scripts]
+stockdata = "stockdata.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

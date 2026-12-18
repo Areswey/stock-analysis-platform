@@ -1,0 +1,6 @@
+from __future__ import annotations
+DEFAULT_MARKET = "A股"
+US_MARKET = "美股"
+PAGE_REFRESH_LIMIT = 200
+PROFILE_REFRESH_DAYS = 365
+MARKET_ROUTE_KEYS = {DEFAULT_MARKET: "a", US_MARKET: "us"}
